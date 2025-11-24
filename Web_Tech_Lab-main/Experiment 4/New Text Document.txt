@@ -1,0 +1,9 @@
+services.msc
+
+Tomcat 10.1/webapps/weblab/
+WEB-INF/
+    ├── classes/
+    │      └── URLServlet.class
+    └── web.xml
+
+http://localhost:8080/weblab/<java file-name>
